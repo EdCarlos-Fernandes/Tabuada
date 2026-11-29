@@ -1,7 +1,24 @@
 # Tabuada
 
-Descubra uma forma envolvente de explorar a multiplicação! Com uma estética elegante e botões neumórficos intuitivos, você poderá desvendar a tabuada de maneira cativante. Clicando nos botões, mergulhe em um mundo de multiplicação fascinante. Aprender a tabuada nunca foi tão visual e divertido. Explore essa experiência interativa e deixe que a magia dos números se revele diante dos seus olhos.
+Meu primeiro projeto: uma tabuada com botões em estilo neumórfico. Em 2025 fiz uma versão 2.0 com temas e histórico, que também está no portfólio.
 
+**Teste online:** [devfernandes.com.br/projetos/tabuada/](https://devfernandes.com.br/projetos/tabuada/)
 
+![Tela do projeto](docs/tela.png)
 
-![Badge Finalizado](https://img.shields.io/static/v1?label=STATUS&message=Finalizado&color=GREEN&style=for-the-badge)
+## Funcionalidades
+
+- Digite um número e veja a tabuada dele.
+- Botão para limpar o resultado.
+- Visual neumórfico, com sombras suaves.
+- Responsivo: o cartão acompanha a largura do celular.
+
+## Tecnologias
+
+HTML, CSS e JavaScript.
+
+## Como rodar
+
+Não precisa instalar nada: baixe o repositório e abra o `index.html` no navegador.
+
+Faz parte do meu portfólio: [devfernandes.com.br](https://devfernandes.com.br/#projetos).
